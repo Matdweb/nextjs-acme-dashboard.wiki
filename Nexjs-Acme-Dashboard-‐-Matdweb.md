@@ -287,9 +287,24 @@ export type InvoiceForm = {
 
 ---
 ## ⚛️ State Management & UI Flow
-- [in progress] 
----
-## 🛠 Key Logic & Business Rules
+This projects works with a client and server flow. API calls, when performed, are done in the background with a auitomatic `POST` action thanks to server actions, learn more here [server actions and mutations | Next.js Docs](https://nextjs.org/docs/app/building-your-application/data-fetching/server-actions-and-mutations)
+
+### /dashboard
+![image](https://github.com/user-attachments/assets/e5ff9ffa-917f-416c-b3a5-15519723bce1)
+
+![image](https://github.com/user-attachments/assets/6eac4e56-2fa1-4dcc-8060-dbe7057b830a)
+
+![image](https://github.com/user-attachments/assets/aafb539a-8eed-40dc-9565-57ef6758f0e3)
+
+![image](https://github.com/user-attachments/assets/51b99445-7a54-4482-8012-bf5196df1bac)
+
+
+### /Invoices
+
+![image](https://github.com/user-attachments/assets/8de84dca-92e4-48b0-ac3b-25209b39977e)
+
+------
+## 🛠 Business Rules
 
 ---
 ## 🚀 How to Run the Project
